@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EveningActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_row="0"
+        android:layout_rowSpan="2"
+        android:layout_column="0"
+        android:layout_columnSpan="3"
+        android:src="@drawable/evening"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_row="2"
+        android:layout_column="0"
+        android:layout_columnSpan="3"
+        android:text="На вечер обязательно, заканчиваем со всеми делами ужинаем и занимаемся своим хобби, как например: Заняться творчеством: рисовать, лепить или делать поделки. Прочитать интересную книгу или статью для расширения кругозора. Послушать музыку или подкаст, чтобы поднять настроение или узнать что-то новое. Приготовить новое блюдо, экспериментируя с рецептами на кухне. Играть в настольные или видеоигры, чтобы развлечься и порадовать себя. Пообщаться с друзьями или близкими, будь то по телефону или в интернете, чтобы поддерживать связи."
+        android:textAlignment="center"
+        app:layout_constraintTop_toBottomOf="@+id/imageView"
+        tools:layout_editor_absoluteX="25dp" />
+
+    <Button
+        android:layout_width="206dp"
+        android:layout_height="49dp"
+        android:layout_row="3"
+        android:layout_column="0"
+        android:layout_columnWeight="@integer/material_motion_duration_short_1"
+        android:onClick="onClick1"
+        android:text="Назад"
+        app:layout_constraintTop_toBottomOf="@+id/textView"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <Button
+        android:layout_width="205dp"
+        android:layout_height="49dp"
+        android:layout_row="3"
+        android:layout_column="1"
+        android:layout_columnWeight="@integer/material_motion_duration_short_1"
+        android:onClick="onClick2"
+        android:text="Далее"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <Button
+        android:id="@+id/buttonSleep"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Пора спать"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/textView"
+        app:layout_constraintTop_toBottomOf="@+id/textView"
+        app:layout_constraintVertical_bias="0.13" />
+</androidx.constraintlayout.widget.ConstraintLayout>
